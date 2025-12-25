@@ -1,0 +1,118 @@
+<!DOCTYPE html><html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>sayangg sayaa nk minta maaff 🥺 💔➡️❤️</title>
+  <style>
+    * { box-sizing: border-box; font-family: "Comic Sans MS", "Comic Sans", cursive; }
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffd1dc, #ffe6f0);
+      overflow: hidden;
+    }
+    .card {
+      background: #fff;
+      padding: 35px 30px;
+      width: 340px;
+      border-radius: 26px;
+      text-align: center;
+      box-shadow: 0 25px 50px rgba(255, 105, 180, 0.35);
+      animation: fadeIn 1s ease;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    h1 { color: #ff4d88; margin-bottom: 10px; font-size: 22px; }
+    p { color: #555; font-size: 15px; line-height: 1.6; }
+    button {
+      margin-top: 20px;
+      padding: 12px 22px;
+      border: none;
+      border-radius: 999px;
+      font-size: 15px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .open-btn { background: #ff69b4; color: white; }
+    .open-btn:hover { background: #ff4d94; transform: scale(1.05); }
+    .apology { display: none; margin-top: 15px; }
+    .photo { width: 100%; border-radius: 18px; margin-top: 15px; }/* EMOTION SLIDER */
+.emotion-box { margin-top: 25px; text-align: center; }
+.emotion-title { color: #ff5f9e; font-size: 15px; margin-bottom: 10px; }
+.emotion-slider { width: 100%; accent-color: #ff5f9e; }
+.emotion-text { margin-top: 15px; font-size: 14px; color: #666; transition: all 0.3s ease; }
+
+/* POPUP CHAT */
+.popup-chat {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #ff69b4;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 18px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  font-size: 14px;
+  z-index: 999;
+  animation: fadeInChat 0.5s ease;
+}
+
+@keyframes fadeInChat {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Teruntuk cicyy ku sayangg🥺✨</h1>
+    <p>Sayaa tauu sayaa salah... dan saya memanggg menyesai buat kamu mcm tu.</p>
+    <button class="open-btn" onclick="openApology()">Cerr sayangg try bukak isi hati saye</button><div class="apology" id="apologyBox">
+  <p>
+    Sayangg, saya minta maaf sebab buat kamu sedih, dan rasa tak dihargai sebab saya tinggai kamu bila masa kamu perlukan sayaa...
+    Sayaa tak ada niat langsung nak sakitkan hati kamu.
+    Sayaa harapp kamu boleh bagi sayaa satu peluang untuk fix balikk semuanya nii🤍
+  </p>
+
+  <img src="https://lh3.googleusercontent.com/pw/AP1GczNXhaRGxnltut61QI1CdDruU_Rl6z-uGQFCGNesufPLbcWSed_3nr8K3tWRSKRNv8cBn6D1E6G0EihjFGv2Eh6ibPgL9KXKKukgQ7llTUS3mYk-tYALEIzKyIYSaqCHEdPwclufaFDxf8qtUuiNVfvWZA=w1079-h1079-s-no-gm?authuser=0" class="photo" />
+
+  <div class="emotion-box">
+    <p class="emotion-title">Seberapa sakit hati cicyy sekarang?</p>
+    <input type="range" min="0" max="100" value="50" class="emotion-slider" id="emotionSlider" oninput="updateEmotion()" />
+    <p class="emotion-text" id="emotionText">Sayaa faham kalau kamu masih perlukan masaa untuk maafkan sayaa😔…</p>
+  </div>
+</div>
+
+  </div>  <div class="popup-chat" id="popupChat">Jangan risauu ayepp kann adee, walaupun tak berapa function, ayepp tetap sayang cicyy 💖</div>  <script>
+    function openApology() {
+      document.querySelector('.open-btn').style.display = 'none';
+      document.getElementById('apologyBox').style.display = 'block';
+    }
+
+    function updateEmotion() {
+      const slider = document.getElementById('emotionSlider');
+      const text = document.getElementById('emotionText');
+      const popup = document.getElementById('popupChat');
+      const value = slider.value;
+
+      if (value < 30) {
+        text.innerText = 'Sayaa faham kalau kamu masih perlukan masaa untuk maafkan sayaa😔…';
+        popup.style.display = 'none';
+      } else if (value < 70) {
+        text.innerText = 'tenkiuuuu sebab masih adaa sikitt sayang cicyy dkt ayepp 👅';
+        popup.style.display = 'none';
+      } else {
+        text.innerText = 'Sayaaa mintaa maaaaaafff banyakk ii kalau sayaa masihh ada kekurangan untuk bahagiakan kamu, sayaa akan perbaiki sepenuhnya kesalahan yang saya buat ni 🥹🤍';
+        popup.style.display = 'block';
+        setTimeout(() => { popup.style.display = 'none'; }, 5000);
+      }
+    }
+  </script></body>
+</html>
